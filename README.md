@@ -14,7 +14,7 @@ src/ ├── utils/ │ └── rag_embeddings/ │ ├── chunking.py # 
 **Getting Into the Project To get started with development or exploration, follow these steps:**
 
 Clone the Repository Clone the project from GitHub to your local machine:
-clone https://github.com/swathika-88/customer_care_agent.git
+clone https://github.com/Jashuva-Billa/customer-care-agnet-RAG.git
 
 Navigate to the Source Code All core application logic and code files are located within the src/ directory:
 cd src This is where you’ll find:
